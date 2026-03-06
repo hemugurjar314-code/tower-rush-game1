@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tower Rush Online Game</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+font-family: Arial;
+text-align:center;
+background:#0f172a;
+color:white;
+margin:0;
+}
+
+header{
+background:#22c55e;
+padding:15px;
+font-size:25px;
+}
+
+#game{
+margin-top:40px;
+font-size:28px;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+background:#22c55e;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#16a34a;
+}
+
+#ad{
+margin-top:40px;
+background:#1e293b;
+padding:20px;
+font-size:18px;
+}
+
+footer{
+margin-top:40px;
+padding:10px;
+background:#020617;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Tower Rush Online Game
+</header>
+
+<h2>Build Your Tower</h2>
+
+<button onclick="addBlock()">Add Block</button>
+
+<div id="game">
+Tower Height : 0
+</div>
+
+<div id="ad">
+Ad Space (Google AdSense Here)
+</div>
+
+<footer>
+Play Free Games Online
+</footer>
+
+<script>
+
+let height = 0;
+
+function addBlock(){
+
+height++;
+
+document.getElementById("game").innerHTML =
+"Tower Height : " + height;
+
+if(height >= 30){
+
+alert("🏆 Tower Completed!");
+
+height = 0;
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
